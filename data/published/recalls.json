@@ -837,6 +837,42 @@
   },
   {
     "schema_version": 1,
+    "id": "83031",
+    "regulator": "Health Canada",
+    "country": "CA",
+    "title": "Marine Clean Collagen Lemon Lime: The affected lots may contain foreign matter",
+    "product": "Marine Clean Collagen Lemon Lime",
+    "category": "Natural health products",
+    "classification": "Type II",
+    "reason": "Product quality",
+    "recall_date": "2026-11-30",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/marine-clean-collagen-lemon-lime-affected-lots-may-contain-foreign-matter",
+    "extras": {
+      "Organization": "Drugs and health products",
+      "What you should do": "Verify if your product is affected.Consult your healthcare provider prior to discontinuing use of the affected product, or for any health concerns.Contact the recalling firm if you have any questions about the recall.Report any health product&nbsp;related&nbsp;side effects&nbsp;to Health Canada.Report any other health product safety&nbsp;complaints&nbsp;to&nbsp;Health Canada.",
+      "Archived": "0"
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "82993",
+    "regulator": "Health Canada",
+    "country": "CA",
+    "title": "Various Nicotine Transdermal Patch and System: Out of Specification (Assay and Impurity)",
+    "product": "Nicotine Transdermal System and Patch",
+    "category": "Natural health products",
+    "classification": "Type III",
+    "reason": "Product quality",
+    "recall_date": "2026-11-30",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/various-nicotine-transdermal-patch-and-system-out-specification-assay-and-impurity",
+    "extras": {
+      "Organization": "Drugs and health products",
+      "What you should do": "Verify if your product is affected.Consult your healthcare provider prior to discontinuing use of the affected product, or for any health concerns.Contact the recalling firm if you have any questions about the recall.Report any health product&nbsp;related&nbsp;side effects&nbsp;to Health Canada.Report any other health product safety&nbsp;complaints&nbsp;to&nbsp;Health Canada.",
+      "Archived": "0"
+    }
+  },
+  {
+    "schema_version": 1,
     "id": "82935",
     "regulator": "Health Canada",
     "country": "CA",
