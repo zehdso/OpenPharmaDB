@@ -837,6 +837,42 @@
   },
   {
     "schema_version": 1,
+    "id": "83036",
+    "regulator": "Health Canada",
+    "country": "CA",
+    "title": "Teva-5 ASA 400mg tablets: Out-of-specification (dissolution)",
+    "product": "TEVA-5 ASA",
+    "category": "Drugs",
+    "classification": "Type II",
+    "reason": "Product quality",
+    "recall_date": "2026-12-02",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/teva-5-asa-400mg-tablets-out-specification-dissolution",
+    "extras": {
+      "Organization": "Drugs and health products",
+      "What you should do": "Verify if your product is affected.Consult your healthcare provider for any health concerns.Contact the recalling firm if you have any questions about the recall.Report any health product&nbsp;related&nbsp;side effects&nbsp;to Health Canada.Report any other health product safety&nbsp;complaints&nbsp;to&nbsp;Health Canada.",
+      "Archived": "0"
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "83023",
+    "regulator": "Health Canada",
+    "country": "CA",
+    "title": "JAMP Senna: Affected lot may contain foreign matter (silica-based)",
+    "product": "JAMP Senna",
+    "category": "Natural health products",
+    "classification": "Type III",
+    "reason": "Contamination",
+    "recall_date": "2026-12-01",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/jamp-senna-affected-lot-may-contain-foreign-matter-silica-based",
+    "extras": {
+      "Organization": "Drugs and health products",
+      "What you should do": "Verify if your product is affected.Consult your healthcare provider prior to discontinuing use of the affected product, or for any health concerns.Contact the recalling firm if you have any questions about the recall.Report any health product&nbsp;related&nbsp;side effects&nbsp;to Health Canada.Report any other health product safety&nbsp;complaints&nbsp;to&nbsp;Health Canada.",
+      "Archived": "0"
+    }
+  },
+  {
+    "schema_version": 1,
     "id": "83031",
     "regulator": "Health Canada",
     "country": "CA",
@@ -20149,7 +20185,7 @@
     "extras": {
       "Organization": "Drugs and health products",
       "What you should do": "Verify if your product is affected.Consult your healthcare provider prior to discontinuing use of the affected product(s), or for any health concerns.Contact the recalling firm if you have any questions about the recall.Report any health product&nbsp;related&nbsp;side effects&nbsp;to Health Canada.Report any other health product safety&nbsp;complaints&nbsp;to&nbsp;Health Canada.",
-      "Archived": "0"
+      "Archived": "1"
     }
   },
   {
@@ -20167,7 +20203,7 @@
     "extras": {
       "Organization": "Drugs and health products",
       "What you should do": "Verify if your product is affected.Consult your healthcare provider prior to discontinuing use of the affected product(s), or for any health concerns.Contact the recalling firm if you have any questions about the recall.Report any health product&nbsp;related&nbsp;side effects&nbsp;to Health Canada.Report any other health product safety&nbsp;complaints&nbsp;to&nbsp;Health Canada.",
-      "Archived": "0"
+      "Archived": "1"
     }
   },
   {
