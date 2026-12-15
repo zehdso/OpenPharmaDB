@@ -3333,7 +3333,7 @@
     "recall_date": "20251016",
     "url": null,
     "extras": {
-      "status": "Ongoing",
+      "status": "Terminated",
       "city": "Rochester",
       "state": "NY",
       "country": "United States",
@@ -3349,6 +3349,7 @@
       "recall_number": "H-0206-2026",
       "product_quantity": "50 cases (600 units)",
       "center_classification_date": "20251121",
+      "termination_date": "20261209",
       "report_date": "20251203",
       "code_info": "lot code 1.22, Best by date: 9/29/2026  UPC Codes: 860002146720"
     }
