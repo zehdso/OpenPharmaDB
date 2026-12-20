@@ -837,6 +837,24 @@
   },
   {
     "schema_version": 1,
+    "id": "83135",
+    "regulator": "Health Canada",
+    "country": "CA",
+    "title": "TheraTears Lubricant Eye Drops recalled due to risk of infection",
+    "product": "TheraTears Lubricant Eye Drops (15 and 30 mL), DIN 02248854",
+    "category": "Drugs",
+    "classification": "Type I",
+    "reason": "Contamination",
+    "recall_date": "2026-12-18",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/theratears-lubricant-eye-drops-recalled-due-risk-infection",
+    "extras": {
+      "Organization": "Controlled substances and cannabis",
+      "What you should do": "Do not use the affected product. Return it to your local pharmacy for proper disposal.Consult a healthcare professional if you have used this product and experience signs of infection, such as eye pain, discharge, fever, or facial pain or pressure, or have other health concerns.Contact Medtech Products Inc. by calling 1-800-443-4908 or by email at medicalaffairs@prestigebrands.com if you have questions about this recall.Report any health product-related adverse reactions or complaints to Health Canada.",
+      "Archived": "0"
+    }
+  },
+  {
+    "schema_version": 1,
     "id": "83112",
     "regulator": "Health Canada",
     "country": "CA",
