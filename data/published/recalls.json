@@ -870,6 +870,60 @@
   },
   {
     "schema_version": 1,
+    "id": "83218",
+    "regulator": "Health Canada",
+    "country": "CA",
+    "title": "NRA-Metformin 500 mg : Out of Specification (thin tablets)",
+    "product": "NRA-Metformin",
+    "category": "Drugs",
+    "classification": "Type II",
+    "reason": "Product quality",
+    "recall_date": "2026-12-31",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/nra-metformin-500-mg-out-specification-thin-tablets",
+    "extras": {
+      "Organization": "Drugs and health products",
+      "What you should do": "Verify if your product is affected.Consult your healthcare provider prior to discontinuing use of the affected product, or for any health concerns.Contact the recalling firm if you have any questions about the recall.Report any health product&nbsp;related&nbsp;side effects&nbsp;to Health Canada.Report any other health product safety&nbsp;complaints&nbsp;to&nbsp;Health Canada.",
+      "Archived": "0"
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "83217",
+    "regulator": "Health Canada",
+    "country": "CA",
+    "title": "Clef des Champs - Basilic Sacré tincture: Daily recommended intake may cause the active ingredient to exceed the allowable limits",
+    "product": "Basilic Sacré Tincture",
+    "category": "Natural health products",
+    "classification": "Type II",
+    "reason": "Product quality",
+    "recall_date": "2026-12-31",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/clef-champs-basilic-sacre-tincture-daily-recommended-intake-may-cause-active",
+    "extras": {
+      "Organization": "Drugs and health products",
+      "What you should do": "Verify if your product is affected.Consult your healthcare provider prior to discontinuing use of the affected product(s), or for any health concerns.Contact the recalling firm if you have any questions about the recall.Report any health product&nbsp;related&nbsp;side effects&nbsp;to Health Canada.Report any other health product safety&nbsp;complaints&nbsp;to&nbsp;Health Canada.",
+      "Archived": "0"
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "83201",
+    "regulator": "Health Canada",
+    "country": "CA",
+    "title": "Aspire Infusions Inc. recalls HALO LIFT 3:1 CBG/THC Swallowable Tablets due to labelling issue",
+    "product": "HALO LIFT 3:1 CBG/THC Swallowable Tablets cannabis extract",
+    "category": "Cannabis",
+    "classification": "",
+    "reason": "Labelling and packaging",
+    "recall_date": "2026-12-30",
+    "url": "https://recalls-rappels.canada.ca/en/alert-recall/aspire-infusions-inc-recalls-halo-lift-31-cbgthc-swallowable-tablets-due-labelling",
+    "extras": {
+      "Organization": "Controlled substances and cannabis",
+      "What you should do": "Check to see if your products are affected.",
+      "Archived": "0"
+    }
+  },
+  {
+    "schema_version": 1,
     "id": "83182",
     "regulator": "Health Canada",
     "country": "CA",
@@ -20113,7 +20167,7 @@
     "extras": {
       "Organization": "Drugs and health products",
       "What you should do": "Verify if your product is affected.Consult your healthcare provider prior to discontinuing use of the affected product(s), or for any health concerns.Contact the recalling firm if you have any questions about the recall.Report any health product&nbsp;related&nbsp;side effects&nbsp;to Health Canada.Report any other health product safety&nbsp;complaints&nbsp;to&nbsp;Health Canada.",
-      "Archived": "0"
+      "Archived": "1"
     }
   },
   {
@@ -20131,7 +20185,7 @@
     "extras": {
       "Organization": "Drugs and health products",
       "What you should do": "Verify if your product is affected.Consult your healthcare provider prior to discontinuing use of the affected product(s), or for any health concerns.Contact the recalling firm if you have any questions about the recall.Report any health product&nbsp;related&nbsp;side effects&nbsp;to Health Canada.Report any other health product safety&nbsp;complaints&nbsp;to&nbsp;Health Canada.",
-      "Archived": "0"
+      "Archived": "1"
     }
   },
   {
